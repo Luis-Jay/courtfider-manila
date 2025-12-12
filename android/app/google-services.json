@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "727856789754",
+    "project_id": "courtfinder-manila",
+    "storage_bucket": "courtfinder-manila.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727856789754:android:c1b71119fcd033c5937143",
+        "android_client_info": {
+          "package_name": "com.example.courtfinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDWdVaDsgJw_N4x1Ywc0bCvqBDsgWWqLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
